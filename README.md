@@ -1,5 +1,6 @@
-<<<<<<< HEAD
-# ShopWave - Full-Stack E-commerce Platform
+# CodeAlpha Tasks
+
+## Task 1 - ShopWave Full-Stack E-commerce Platform
 
 ## Overview
 ShopWave is a robust, full-stack e-commerce application built using Node.js, Express.js, and MongoDB for the backend, paired with an interactive frontend powered by Vanilla JavaScript, HTML, and CSS. It features a fully functional RESTful API and a seamless shopping experience.
