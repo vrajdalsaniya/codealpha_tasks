@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopWave - Full-Stack E-commerce Platform
 
 ## Overview
@@ -88,3 +89,6 @@ The server will start on `http://localhost:5000` (or the port specified in your 
 
 ## License
 This project is licensed under the ISC License.
+=======
+# codealpha_tasks
+>>>>>>> b63efdc04db67c19ce0c47a3d82b5712ec258780
